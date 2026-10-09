@@ -65,19 +65,7 @@ A music web app focused on a clean interface and an enjoyable listening experien
 
 <img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution snake" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=adityan271&bg_color=020617&color=67e8f9&line=06b6d4&point=ffffff&area=true&hide_border=true" width="100%" alt="Contribution activity graph" />
-
 </div>
-
-<div align="center">
-
-### 🏆 Achievements
-
-<img src="https://github-profile-trophy.vercel.app/?username=adityan271&theme=algolia&no-frame=true&no-bg=true&margin-w=6&row=1&column=5" width="95%" alt="GitHub trophies" />
-
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=adityan271&label=PROFILE%20VIEWS&color=0891b2&style=flat-square" alt="Profile views" />
 
 <br/><br/>
 
